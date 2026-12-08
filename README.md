@@ -4,14 +4,14 @@ A **0.94M-parameter** chess transformer that plays without search: one forward p
 no tree search, no lookahead. It solves **74.6%** of DeepMind's 10,000-puzzle benchmark, where
 DeepMind's 9M-parameter searchless model solves 85.5%, and plays at roughly 2000-level strength.
 
+**[Play against Pawn in your browser](https://d3xvn.com/pawn)**. The model runs locally on your device.
+
 It was trained from scratch on a single MacBook (M4 Pro) in about 10 hours, using Stockfish
 evaluations from the public [Lichess evaluation database](https://database.lichess.org/#evals).
 
 ![Pawn checkmating Stockfish 19 at its 2500 Elo setting](assets/pawn-vs-stockfish.gif)
 
 *One of Pawn's wins against Stockfish 19 at its limited-strength 2500 Elo setting.*
-
-**[Play against Pawn in your browser](https://d3xvn.com/pawn)**. The model runs locally on your device.
 
 ## Results
 
