@@ -6,6 +6,8 @@ DeepMind's 9M-parameter searchless model solves 85.5%, and plays at roughly 2000
 
 **[Play against Pawn in your browser](https://d3xvn.com/pawn)**. The model runs locally on your device.
 
+**[Read how it was built](https://medium.com/@d3xvn/how-i-trained-pawn-the-strongest-transformer-based-searchless-chess-model-below-1m-parameters-67c5a58b31e8)**, a technical write-up on Medium.
+
 It was trained from scratch on a single MacBook (M4 Pro) in about 10 hours, using Stockfish
 evaluations from the public [Lichess evaluation database](https://database.lichess.org/#evals).
 
