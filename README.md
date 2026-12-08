@@ -11,6 +11,8 @@ evaluations from the public [Lichess evaluation database](https://database.liche
 
 *One of Pawn's wins against Stockfish 19 at its limited-strength 2500 Elo setting.*
 
+**[Play against Pawn in your browser](https://d3xvn.com/pawn)**. The model runs locally on your device.
+
 ## Results
 
 | Metric | Pawn (0.94M) |
